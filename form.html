@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table{
+            margin: auto;
+        }
+    </style>
+</head>
+<body>
+    <table border="2" callpadding="5" callspacing="0";>
+    <form>
+        <tr><td>
+        <label for="name">name:</label>
+        <input type="text" pattern="[a-z]+"><br>
+        </td></tr>
+
+        <tr><td>
+        <label for="gender">gender:</label>
+        <label for="male">male:</label>
+        <input type="radio" name="gender">
+        <label for="female">female:</label>
+        <input type="radio" name="gender"><br>
+        </td></tr>
+
+        <tr><td>
+            <label for="city">City:</label>
+            <select name="city">
+                <option value=""></option>
+                <option value="Ahmedabad">Ahmedabad</option>
+                <option value="Surat">Surat</option>
+            </select>
+        </td></tr>
+
+        <tr><td>
+        <label for="email">email:</label>
+        <input type="email"><br>
+        </td></tr>
+        
+        <tr><td>
+        <label for="password">password:</label>
+        <input type="password" pattern="[0-9a-z]{8}"><br>
+        </td></tr>
+
+        <tr><td>
+        <label for="contact">contact</label>
+        <input type="contact" pattern="[0-9]{10}"><br>
+        </td></tr>
+
+        <tr><td>
+        <label for="hobby">hobby:</label>
+
+        <label for="hobby1">Dance</label>
+        <input type="checkbox" name="hobby1">
+
+        <label for="hobby2">cooking</label>
+        <input type="checkbox" name="hobby2"><br>
+        </td></tr>
+
+        <tr><td>
+        <input type="button" onclick="alert('saved data')" value="submit">
+        </td></tr>
+
+    </form>
+    </table>
+</body>
+</html>
